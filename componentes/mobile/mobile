@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Comunidad Montessori del Valle</title>
+<!-- Google Fonts: Fredoka & Montserrat -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            montBlue: '#15aacc',
+            montGreen: '#4bc433',
+            montCoral: '#ef5b3a',
+            montYellow: '#FCCB26',
+            montCream: '#F4DEC3',
+            montPink: '#FAAFA9',
+            montDark: '#222222'
+          },
+          fontFamily: {
+            display: ['Fredoka', 'Quicksand', 'sans-serif'],
+            body: ['Montserrat', 'sans-serif']
+          },
+          borderRadius: {
+            '4xl': '28px',
+            '5xl': '36px'
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom Styles -->
+<style data-purpose="typography">
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #222222;
+      background-color: #f3f4f6;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Fredoka', 'Quicksand', sans-serif;
+    }
+  </style>
+<style data-purpose="decorations">
+    /* Subtle organic shapes floating softly */
+    .blob-shape {
+      border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    }
+    .cloud-shape {
+      border-radius: 50px 50px 40px 40px;
+    }
+  </style>
+<!-- END: Custom Styles -->
+</head>
+<body class="min-h-screen py-4 sm:py-10 px-2 sm:px-4 flex justify-center items-start antialiased selection:bg-montCoral selection:text-white">
+<!-- BEGIN: MainMobileContainer -->
+<!-- Constrained central container (566px max width) mimicking mobile canvas on desktop -->
+<div class="w-full max-w-[566px] bg-white rounded-3xl shadow-2xl overflow-hidden relative border border-gray-100 flex flex-col" id="app-container">
+<!-- BEGIN: NavigationBar -->
+<header class="p-3 sm:p-4 relative z-20" data-purpose="main-navigation">
+<nav class="bg-montBlue text-white rounded-full px-4 py-2.5 flex items-center justify-between shadow-md">
+<!-- Text Links -->
+<div class="flex items-center space-x-2.5 sm:space-x-4 text-[12px] sm:text-[13px] font-semibold tracking-wide">
+<a class="hover:text-montYellow transition-colors duration-200" href="#hero">Inicio</a>
+<a class="hover:text-montYellow transition-colors duration-200" href="#nosotros">Nosotros</a>
+<a class="hover:text-montYellow transition-colors duration-200" href="#modelo">Modelo</a>
+<a class="hover:text-montYellow transition-colors duration-200" href="#contacto">Contacto</a>
+</div>
+<!-- Logo Badge -->
+<a class="flex items-center space-x-1.5 bg-white/10 hover:bg-white/20 transition-all rounded-full pl-2 pr-3 py-1" href="#hero"><img src="https://lh3.googleusercontent.com/aida/ALJJyrALVBCJoLDoVj5Zkn9vYJqCQJFV9gB8pVqYCBo4Fc6geZRhoiREsMJXYxQv5Y1b0wIByva0JhlovsGDzNl3ELjiTls3FKMoX_cjPfiEOcLjNNpmiq2IIVB3FCgZw1zYsJx_ocSkwni106LhbwpFD47VmG3h4SlC4OOeJASGViT0zQvPokZiVgzPxeUt_NwISxBkZ_FSQLieNJoXxDTnPkxjmOmiD-JW0ATdl1gR9-A" alt="Comunidad Montessori del Valle" class="h-8 w-auto object-contain" style="max-height: 32px;"></a>
+</nav>
+</header>
+<!-- END: NavigationBar -->
+<main class="relative z-10 px-4 sm:px-6 pt-2 pb-8 flex-1">
+<!-- BEGIN: HeroSection -->
+<section class="relative text-center pt-2 pb-6" data-purpose="hero-section" id="hero">
+<!-- Decorative Background Elements -->
+<div aria-hidden="true" class="absolute -top-3 -left-3 w-16 h-16 rounded-full border-4 border-montYellow/70 -z-10 pointer-events-none opacity-80"></div>
+<div aria-hidden="true" class="absolute top-16 -right-2 w-10 h-10 text-montCoral -z-10 pointer-events-none opacity-90 animate-pulse">
+<!-- Coral Sparkle Star -->
+<svg fill="currentColor" viewBox="0 0 100 100">
+<path d="M50 0 C52 35 65 48 100 50 C65 52 52 65 50 100 C48 65 35 52 0 50 C35 48 48 35 50 0 Z"></path>
+</svg>
+</div>
+<!-- Headline with highlighted colored words -->
+<h1 class="text-2xl sm:text-3xl font-display font-bold leading-tight text-montDark mb-4 px-2">
+          Cada <span class="text-montCoral">niño</span> tiene una forma única de <font color="#fccb26">Aprender</font></h1>
+<!-- Hero Classroom Image -->
+<div class="relative mx-auto my-4 max-w-full overflow-hidden rounded-4xl shadow-lg border-2 border-montCream/60 group">
+<img alt="Bright and warm authentic Montessori classroom interior with natural wooden shelves, child-sized wooden furniture, learning materials neatly organized, warm natural sunlight streaming in, soft cheerful cozy education atmosphere, soft blur background" class="w-full h-56 sm:h-64 object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" loading="eager" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHyIe-7RD5GMBLuBm_Uccl6nJMiKrfJCvAQ39OuAeqGejhvjrGH5XA2uKUZCLKJeLyHy-i-LONdv9JcvnfityfnuldVjZq74F1_g8-8mg5B0BoKEKKwZXqPkZQaoSVqfGQ7sgGs6k8_p3Lc46Mmdt3b1uy4AwJ05nmsYBAfbZiOmyb0jK2deQgVxo-rMxA9IzKKsjQ6489QIYoaFEaPJ7xT-nUqMKr7XcxwAaIUBM9CnMNeu42D2tL">
+<!-- Gentle gradient tint -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<!-- Supportive Text -->
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed max-w-md mx-auto mb-6 px-3">
+          Acompañamos a cada niño en su desarrollo, respetando su individualidad, sus tiempos y su manera de descubrir el mundo.
+        </p>
+<!-- Primary CTA Button -->
+<div class="px-3">
+<a class="inline-block w-full py-3.5 px-6 bg-montGreen hover:bg-[#43b02d] text-white text-base sm:text-lg font-display font-bold rounded-full shadow-lg hover:shadow-xl transform active:scale-95 transition-all duration-200 tracking-wide text-center" href="#contacto">
+            Ven a Conocernos
+          </a>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: AboutSection -->
+<section class="relative pt-6 pb-6" data-purpose="about-section" id="nosotros">
+<!-- Decorative Soft Pink Cloud Shape -->
+<div aria-hidden="true" class="absolute top-4 -right-10 w-28 h-14 bg-montPink/40 cloud-shape -z-10 blur-[1px] pointer-events-none"></div>
+<div class="text-center mb-5">
+<h2 class="text-2xl sm:text-3xl font-display font-bold text-montDark inline-block relative">
+            ¿Quiénes somos?
+            <!-- Playful small green triangle decoration -->
+<span aria-hidden="true" class="absolute -top-1 -right-4 w-3.5 h-3.5 bg-montGreen rounded-sm rotate-12"></span>
+</h2>
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed mt-3 px-2 text-justify sm:text-center">
+            Somos una comunidad educativa inspirada en la filosofía Montessori, comprometida con el desarrollo de cada niño. Desde nuestros inicios, buscamos ofrecer un espacio donde el aprendizaje se viva de manera individualizada, respetando las <strong class="font-semibold text-montDark">características, necesidades y capacidades</strong> de cada alumno. Creemos que una educación significativa comienza cuando los niños se sienten seguros, valorados y libres de descubrir sus habilidades.
+          </p>
+</div>
+<!-- Misión, Valores, Visión Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
+<!-- Misión -->
+<article class="bg-montBlue text-white rounded-2xl p-4 shadow-md flex flex-col justify-start relative overflow-hidden group hover:translate-y-[-2px] transition-transform duration-200">
+<h3 class="font-display font-bold italic text-base sm:text-lg mb-1.5 flex items-center gap-1.5">
+<span>Misión</span>
+</h3>
+<p class="text-xs leading-relaxed font-body text-white/95">
+              Guiar a cada niño en el descubrimiento de sus potencialidades mediante el amor, el respeto y un ambiente preparado.
+            </p>
+</article>
+<!-- Valores -->
+<article class="bg-montBlue text-white rounded-2xl p-4 shadow-md flex flex-col justify-start relative overflow-hidden group hover:translate-y-[-2px] transition-transform duration-200">
+<h3 class="font-display font-bold italic text-base sm:text-lg mb-1.5 flex items-center gap-1.5">
+<span>Valores</span>
+</h3>
+<p class="text-xs leading-relaxed font-body text-white/95">
+              Respeto, autonomía, libertad responsable, empatía, amor por el conocimiento y trabajo colaborativo.
+            </p>
+</article>
+<!-- Visión -->
+<article class="bg-montBlue text-white rounded-2xl p-4 shadow-md flex flex-col justify-start relative overflow-hidden group hover:translate-y-[-2px] transition-transform duration-200">
+<h3 class="font-display font-bold italic text-base sm:text-lg mb-1.5 flex items-center gap-1.5">
+<span>Visión</span>
+</h3>
+<p class="text-xs leading-relaxed font-body text-white/95">
+              Ser una comunidad referente donde los niños crezcan felices, independientes y seguros de sí mismos.
+            </p>
+</article>
+</div>
+</section>
+<!-- END: AboutSection -->
+<!-- BEGIN: AccessButtonsAndFAQ -->
+<section class="pt-4 pb-6 relative" data-purpose="quick-access-and-faq" id="modelo">
+<!-- Floating organic blob background -->
+<div aria-hidden="true" class="absolute -left-6 top-1/3 w-20 h-20 bg-montPink/30 blob-shape -z-10 pointer-events-none"></div>
+<!-- 3 Big Coral Action Buttons -->
+<div class="space-y-3 mb-8 px-2">
+<a class="block w-full text-center py-3 bg-montCoral hover:bg-[#e04f2e] text-white font-display font-bold text-base rounded-full shadow-md hover:shadow-lg transition-all duration-200 tracking-wide" href="#contacto">
+            Inscripciones
+          </a>
+<a class="block w-full text-center py-3 bg-montCoral hover:bg-[#e04f2e] text-white font-display font-bold text-base rounded-full shadow-md hover:shadow-lg transition-all duration-200 tracking-wide" href="#contacto">
+            Niveles Educativos
+          </a>
+<a class="block w-full text-center py-3 bg-montCoral hover:bg-[#e04f2e] text-white font-display font-bold text-base rounded-full shadow-md hover:shadow-lg transition-all duration-200 tracking-wide" href="#contacto">
+            Actividades
+          </a>
+</div>
+<!-- Yellow Wave/Squiggle Divider -->
+<div aria-hidden="true" class="w-full flex justify-center py-2 mb-6">
+<svg fill="none" height="20" viewBox="0 0 180 20" width="180" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 10C15 2 25 18 38 10C51 2 61 18 74 10C87 2 97 18 110 10C123 2 133 18 146 10C159 2 169 18 178 10" stroke="#FCCB26" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</div>
+<!-- FAQ Title with Chat Bubble and Green Word -->
+<div class="flex items-center justify-center space-x-2.5 mb-6 text-center">
+<h2 class="text-2xl sm:text-3xl font-display font-bold text-montDark">
+<span class="text-montGreen">Preguntas</span> frecuentes
+          </h2>
+<!-- Blue Chat Bubble Icon -->
+<div class="w-8 h-8 rounded-full bg-montBlue flex items-center justify-center shadow text-white shrink-0">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"></path>
+</svg>
+</div>
+</div>
+<!-- FAQ Items List -->
+<div class="space-y-4 px-1">
+<!-- Question 1 -->
+<div class="bg-gray-50/80 rounded-2xl p-3.5 border border-gray-100 shadow-sm">
+<h4 class="font-display font-bold italic text-montDark text-sm sm:text-base mb-1">
+              1. ¿Qué es el método Montessori?
+            </h4>
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed text-left">
+              Es una filosofía educativa que promueve la autonomía, la exploración y el aprendizaje activo, respetando las características y el ritmo de desarrollo de cada niño.
+            </p>
+</div>
+<!-- Question 2 -->
+<div class="bg-gray-50/80 rounded-2xl p-3.5 border border-gray-100 shadow-sm">
+<h4 class="font-display font-bold italic text-montDark text-sm sm:text-base mb-1">
+              2. ¿Cómo puedo conocer la escuela?
+            </h4>
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed text-left">
+              Puedes comunicarte con nosotros por WhatsApp para solicitar información y coordinar una visita.
+            </p>
+</div>
+<!-- Question 3 -->
+<div class="bg-gray-50/80 rounded-2xl p-3.5 border border-gray-100 shadow-sm">
+<h4 class="font-display font-bold italic text-montDark text-sm sm:text-base mb-1">
+              3. ¿Cómo se trabaja la inclusión?
+            </h4>
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed text-left">
+              Buscamos reconocer las necesidades individuales de cada alumno y ofrecer acompañamiento respetuoso, manteniendo una comunicación cercana con las familias.
+            </p>
+</div>
+<!-- Question 4 -->
+<div class="bg-gray-50/80 rounded-2xl p-3.5 border border-gray-100 shadow-sm">
+<h4 class="font-display font-bold italic text-montDark text-sm sm:text-base mb-1">
+              4. ¿Cómo puedo solicitar información sobre las colegiaturas?
+            </h4>
+<p class="text-xs sm:text-sm text-gray-700 leading-relaxed text-left">
+              Contáctanos directamente para conocer los costos, requisitos y disponibilidad de inscripción.
+            </p>
+</div>
+</div>
+</section>
+<!-- END: AccessButtonsAndFAQ -->
+<!-- BEGIN: ContactSection -->
+<section class="pt-6 pb-4 relative" data-purpose="contact-section" id="contacto">
+<!-- Title and Subtitle -->
+<div class="text-center mb-5">
+<h2 class="text-2xl sm:text-3xl font-display font-bold text-montDark">
+            Estamos aquí para conocerte
+          </h2>
+<p class="text-xs sm:text-sm text-gray-700 mt-2 px-3">
+            ¿Quieres conocer nuestra propuesta educativa? <strong class="font-semibold text-montDark">Nos encantará acompañarte y resolver tus dudas.</strong>
+</p>
+</div>
+<!-- Yellow Information Card with Coral Star Accent -->
+<div class="relative bg-montYellow text-montDark rounded-3xl p-5 sm:p-6 shadow-md my-4">
+<!-- Coral Star on top corner -->
+<div aria-hidden="true" class="absolute -top-3.5 -right-3 text-montCoral w-8 h-8">
+<svg fill="currentColor" viewBox="0 0 100 100">
+<path d="M50 0 C52 35 65 48 100 50 C65 52 52 65 50 100 C48 65 35 52 0 50 C35 48 48 35 50 0 Z"></path>
+</svg>
+</div>
+<!-- Contact items list -->
+<ul class="space-y-3 text-xs sm:text-sm font-medium">
+<li class="flex items-start gap-2.5">
+<span class="w-5 h-5 rounded-full bg-white/70 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">f</span>
+<span><strong>Facebook:</strong> @Comunidad Montessori del Valle</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="w-5 h-5 rounded-full bg-white/70 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">📞</span>
+<span><strong>Teléfono y WhatsApp:</strong> <a class="hover:underline font-bold text-montDark" href="tel:+8717181585">+871 718 1585</a></span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="w-5 h-5 rounded-full bg-white/70 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">📷</span>
+<span><strong>Instagram:</strong> @montessori_delvalle</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="w-5 h-5 rounded-full bg-white/70 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">📍</span>
+<span class="leading-snug"><strong>Dirección:</strong> C. Francisco Dingler #219, Col. Nueva Los Ángeles, Torreón, Coahuila, México. C.P. 27140.</span>
+</li>
+</ul>
+</div>
+<!-- Social Tech Mockup Image -->
+<div class="my-6 rounded-3xl overflow-hidden shadow-lg border border-gray-200">
+<img alt="Clean tech mockup of a laptop and a modern smartphone side by side displaying a school Facebook social media profile page, clean minimalist backdrop, warm soft studio lighting" class="w-full h-auto object-cover" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHtUXO9GKGWW4KCRSHgo0dbIWFN9XeMKtB_XrBmPQUA2lM_VYi4jkbvCzooIs3Gjy1e2RGofFK2RaP9zQTZmHOpOsvRuwmQIOOhPyydsw2XEYcX_l5MG5eqPrw4QDw2Sei61zGP-iI9IaQM9zGGHTQwBAmiJ2o8aaebF6iKsTFPQKCHhDl8THRGnUZSVTJ2Aiwr0WBwLlfUcymJ1cfGUhb2FpFBXAX9BVkhFF_Thiz-W_2Zlh7O4WR">
+</div>
+<!-- Invitation Callout -->
+<div class="text-center px-4 py-2">
+<p class="text-base sm:text-lg text-montDark">
+<strong class="font-display font-bold">¡Forma parte de nuestra comunidad!</strong>
+</p>
+<p class="text-xs sm:text-sm text-gray-600 mt-1 max-w-sm mx-auto">
+            Contáctanos para conocer más sobre nuestros niveles educativos y el proceso de inscripción.
+          </p>
+</div>
+<!-- Central Logo & Motto Badge -->
+<div class="mt-8 flex flex-col items-center justify-center text-center">
+<div class="w-24 h-16 flex items-center justify-center mb-1">
+<svg fill="none" height="54" viewBox="0 0 200 120" width="90" xmlns="http://www.w3.org/2000/svg">
+<!-- House outline -->
+<path d="M40 70 L100 20 L160 70 L150 70 L150 110 L50 110 L50 70 Z" fill="#EF5B3A"></path>
+<path d="M100 15 L25 75 L38 85 L100 35 L162 85 L175 75 Z" fill="#FCCB26"></path>
+<!-- Child figure inside -->
+<circle cx="100" cy="65" fill="#FFFFFF" r="14"></circle>
+<path d="M82 105 C82 85, 118 85, 118 105 Z" fill="#FFFFFF"></path>
+<!-- Heart or sprout -->
+<circle cx="100" cy="50" fill="#15AACC" r="4"></circle>
+</svg>
+</div>
+<span class="font-display font-bold text-lg text-montDark tracking-tight">Comunidad Montessori del Valle</span>
+<span class="text-xs text-montCoral font-semibold tracking-wider uppercase mt-0.5">Crecer en comunidad.</span>
+</div>
+</section>
+<!-- END: ContactSection -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="border-t border-gray-100 bg-gray-50/70 py-4 px-6 text-center" data-purpose="footer-navigation">
+<div class="flex justify-center items-center space-x-4 text-xs text-gray-400 font-medium">
+<a class="hover:text-montBlue transition-colors" href="#hero">Inicio</a>
+<span>•</span>
+<a class="hover:text-montBlue transition-colors" href="#nosotros">Nosotros</a>
+<span>•</span>
+<a class="hover:text-montBlue transition-colors" href="#modelo">Modelo educativo</a>
+<span>•</span>
+<a class="hover:text-montBlue transition-colors" href="#contacto">Contacto</a>
+</div>
+<p class="text-[10px] text-gray-400 mt-2 font-light">
+        © Comunidad Montessori del Valle. Todos los derechos reservados.
+      </p>
+</footer>
+<!-- END: Footer -->
+</div>
+<!-- END: MainMobileContainer -->
+
+
+
+
+</body></html>
